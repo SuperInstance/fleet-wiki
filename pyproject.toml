@@ -9,6 +9,9 @@ license = {text = "MIT"}
 [project.scripts]
 fleet-wiki = "cli:main"
 
+[tool.setuptools]
+py-modules = ["cli", "generator", "search", "wiki"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
